@@ -2,7 +2,7 @@
 
 **Location**: Hangzhou, Zhejiang, China (GMT+08:00)
 
-**Email**: [huxin0817.hx@gmail.com](mailto:huxin0817.hx@gmail.com)
+**Email**: [huxin0817@icloud.com](mailto:huxin0817@icloud.com)
 
 ## Biography
 
